@@ -1,2 +1,10 @@
 # veille_technologie
-l'ensemble de mes workshops en veille technologie
+Présentation:
+Ce repository contient les différents workshops réalisés dans le cadre de la veille technologie.
+Contenu:
+*workshop1:
+*Workshop2:
+*Workshop3:
+*Workshop4:
+Chaque workshop contient les documents et les fichiers réalisés pendant les séances de travail.
+                                                                       Année universitaire: 2026/2027
