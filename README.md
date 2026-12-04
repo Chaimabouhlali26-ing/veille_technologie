@@ -2,7 +2,7 @@
 Présentation:
 Ce repository contient les différents workshops réalisés dans le cadre de la veille technologie.
 Contenu:
-*workshop1:
+*workshop1:Quelques notions de base sur l'intelligence artificielle,ses applications et ses limites
 *Workshop2:
 *Workshop3:
 *Workshop4:
